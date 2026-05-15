@@ -1,0 +1,11 @@
+top menu font: Stolzl Book
+blue section font 
+		top: Stolzl Regular
+		text: Stolzl Medium
+map seciton: Stolzl Medium
+horse section font 
+		top: Stolzl Regular
+		text: Stolzl Medium
+
+topmenu bg: #1f1b29
+footer bg: #44feaa

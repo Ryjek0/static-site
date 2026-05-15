@@ -1,0 +1,45 @@
+{% trans_default_domain 'main' %}
+{% block footer %}
+    <div class="container-fluid px-0 gx-0 footer">
+        <div class="col-12 background-mid" style="background-color: #44feaa; min-height: 30vh;">
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    <div class="col-md-7">
+                        <img src="{{ asset('images/footer/logo.png') }}" alt="Footer logo" class="mb-3" style="max-width: 300px;">
+                        <p class="text-white mb-0">{{ 'HOMEPAGE.FOOTER_DESC'|trans|raw|nl2br }}</p>
+                    </div>
+                    <div class="col-md-5">
+                        <h4 class="text-white text-center mb-4 fs-3">{{ 'HOMEPAGE.FOOTER_SOCIAL'|trans|raw|nl2br }}</h4>
+                        <div class="d-flex justify-content-center gap-4">
+                            <a href="" target="_blank" class="text-decoration-none transition-scale">
+                                <img src="{{ asset('images/footer/icon-fb.png') }}" alt="Facebook" style="width: 50px; height: 50px; transition: transform 0.3s ease;">
+                            </a>
+                            <a href="" class="text-decoration-none transition-scale" target="_blank">
+                                <img src="{{ asset('images/footer/icon-ig.png') }}" alt="Instagram" style="width: 50px; height: 50px; transition: transform 0.3s ease;">
+                            </a>
+{#                            <a href="#" class="text-decoration-none transition-scale" target="_blank">#}
+{#                                <img src="{{ asset('images/footer/icon-tt.png') }}" alt="TikTok" style="width: 50px; height: 50px; transition: transform 0.3s ease;">#}
+{#                            </a>#}
+                            <a href="" class="text-decoration-none transition-scale" target="_blank">
+                                <img src="{{ asset('images/footer/icon-dc.png') }}" alt="Discord" style="width: 50px; height: 50px; transition: transform 0.3s ease;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid px-0 gx-0 bg-dark">
+            <div class="container py-4">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <div class="d-flex justify-content-center gap-4">
+{#                            <a href="#" class="text-white text-decoration-none">Terms and conditions</a>#}
+                            <a href="{{ path('app_base_privacypolicy') }}" class="text-white text-decoration-none">{{ 'HOMEPAGE.LINK_PRIVACY'|trans }}</a>
+{#                            <a href="#" class="text-white text-decoration-none">Edit consent</a>#}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

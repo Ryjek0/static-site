@@ -1,0 +1,10 @@
+twig:
+    file_name_pattern: '*.twig'
+    globals:
+      ios_shop_url: "https://apps.apple.com/app/id"
+      android_shop_url: "https://play.google.com/store/apps/details"
+      steam_shop_url: "https://store.steampowered.com/app/"
+
+when@test:
+    twig:
+        strict_variables: true

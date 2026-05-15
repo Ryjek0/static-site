@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+{% trans_default_domain 'main' %}
+{% block body %}
+    <div id="privacy-policy" class="container">
+        {{ "PRIVACY.CONTENT"|trans|raw|nl2br }}
+    </div>
+{% endblock %}
+
+{% block title %}
+    {{ "PRIVACY.TITLE"|trans }}
+{% endblock %}
+

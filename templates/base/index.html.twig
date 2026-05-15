@@ -1,0 +1,164 @@
+{% extends 'base.html.twig' %}
+{% trans_default_domain 'main' %}
+
+{% block title %}{{ 'HOMEPAGE.TITLE'|trans }}{% endblock %}
+
+{% block body %}
+    <div class="container-fluid px-0 gx-0">
+        <div class="row justify-content-center g-0">
+            <div class="col-12">
+                <img src="{{ asset('images/back-top.jpg') }}" alt="Logo" class="img-fluid w-100 h-auto">
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid px-0 gx-0">
+        <div class="row justify-content-center g-0">
+            <div class="col-12 background-mid" style="background-image: url('{{ asset('images/back-mid.jpg') }}'); min-height: 40vh; background-size: cover; background-position: center;">
+                <div class="row align-items-center">
+                    <div class="col-md-6 col-sm-12 position-relative phone-screen">
+                        <div class="phone-frame position-relative"
+                             style="background-image: url('{{ asset('images/phone/all.png') }}');
+                                     background-size: contain;
+                                     background-repeat: no-repeat;
+                                     padding-top: 85.86%; /* 564/845 aspect ratio */
+                                     z-index: 2;">
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-sm-12 h-100 phone-screen-description">
+                        <div style="padding: 10px;">
+                            <h2 style="font-weight: bold">{{ 'HOMEPAGE.PHONE_SECTION_CAP'|raw|trans }}</h2>
+                            <p>{{ 'HOMEPAGE.PHONE_SECTION_DESC'|trans|raw|nl2br }}</p>
+                            <div class="row g-3 mt-4">
+{#                                col-lg-4 col-md-4 #}
+                                <div class="col-4">
+                                    <a href="{{ android_shop_url }}" target="_blank">
+                                        <div class="btn-platform w-100 btn-android"></div>
+                                    </a>
+                                </div>
+                                <div class="col-4">
+                                    <a href="{{ ios_shop_url }}" target="_blank">
+                                        <div class="btn-platform w-100 btn-ios"></div>
+                                    </a>
+                                </div>
+                                <div class="col-4">
+                                    <a href="{{ steam_shop_url }}" target="_blank">
+                                        <div class="btn-platform w-100 btn-steam"></div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="container-fluid px-0 gx-0 position-relative" style="top:-60px;">
+        <div class="row justify-content-center g-0 position-relative">
+            <div class="col-12 background-mid" style="background-image: url('{{ asset('images/back-mid2.jpg') }}'); min-height: 40vh; background-size: cover; background-position: center;">
+                <div class="d-flex justify-content-center h-100 align-items-center text-white position-relative text-center" style="z-index: 3;">
+                    <h1>{{ 'HOMEPAGE.MAP_CAP'|trans|raw }}</h1>
+                </div>
+            </div>
+            <div class="girlContainer d-none d-lg-block d-md-block">
+                <img src="{{ asset('images/girl.png') }}"
+                     alt="Girl character"
+                     class="img-fluid position-absolute top-0 end-0"
+                     style="max-width: 25%; height: auto; z-index: 2;">
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid px-0 gx-0" style="margin-top: -60px;">
+        <div class="row justify-content-center g-0">
+            <div class="col-12 background-mid" style="background-image: url('{{ asset('images/back-mid3.png') }}'); min-height: 40vh; background-size: cover; background-position: center;">
+                <div class="row align-items-center h-100 text-center">
+                    <div class="col-1"></div>
+                    <div class="col-md-6 col-sm-12">
+{#                        <img src="{{ asset('images/horse.png') }}"#}
+{#                             alt="Horse character"#}
+{#                             class="img-fluid top-0 end-0"#}
+{#                             style="max-width: 15%; height: auto; z-index: 2;">#}
+                        <div class="text-start" style="margin-top: 30px;padding: 10px;">
+                            <h2>{{ 'HOMEPAGE.DESKTOP_SECTION_CAP'|trans|raw }}</h2>
+                            <p>{{ 'HOMEPAGE.DESKTOP_SECTION_DESC'|trans|raw|nl2br }}</p>
+                        </div>
+                    </div>
+                    <div class="col-md-5 col-sm-12 devices-screens position-relative">
+
+                        <div class="phone-frame position-relative w-100"
+                             style="background-image: url('{{ asset('images/phone/tabletpc.png') }}');
+                                     background-size: contain;
+                                     background-repeat: no-repeat;
+                                     padding-top:69.86%;
+                                     z-index: 3;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="news-section" class="container-fluid px-0 gx-0 position-relative" style="z-index:3;">
+        <div class="row justify-content-center g-0">
+            <div class="col-12 background-mid news-all" style="background-color: #000;  padding: 2rem 0;">
+{#                min-height: 40vh;#}
+                {% if false %}
+                <div class="container">
+                    <div class="row g-4">
+                        <!-- News Column 1 -->
+                        <div class="col-md-4">
+                            <div class="card border-0 bg-transparent">
+                                <div class="position-relative">
+                                    <img src="{{ asset('images/web.jpg') }}" class="card-img-top img-fluid w-100" alt="Latest stable updates" style="height: 200px; object-fit: cover;">
+                                    <span class="position-absolute bottom-0 start-0 badge  text-white fs-6" style="background-color: #44feaa; padding-right: 30%; border-radius: 0;">UPDATE</span>
+                                </div>
+                                <div class="card-body px-0 text-white">
+                                    <h3 class="card-title mb-3">Latest Stable Updates</h3>
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="text-white">May 18, 2025</span>
+                                    </div>
+                                    <a href="#" class="btn btn-link text-white p-0 fs-3">Read More ></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- News Column 2 -->
+                        <div class="col-md-4">
+                            <div class="card border-0 bg-transparent">
+                                <div class="position-relative">
+                                    <img src="{{ asset('images/web.jpg') }}" class="card-img-top img-fluid w-100" alt="Horse care features" style="height: 200px; object-fit: cover;">
+                                    <span class="position-absolute bottom-0 start-0 badge  text-white fs-6" style="background-color: #44feaa; padding-right: 30%; border-radius: 0;">UPDATE</span>
+                                </div>
+                                <div class="card-body px-0 text-white">
+                                    <h3 class="card-title mb-3">New Horse Care Features</h3>
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="text-white">May 18, 2025</span>
+                                    </div>
+                                    <a href="#" class="btn btn-link text-white p-0 fs-3">Read More ></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- News Column 3 -->
+                        <div class="col-md-4">
+                            <div class="card border-0 bg-transparent">
+                                <div class="position-relative">
+                                    <img src="{{ asset('images/web.jpg') }}" class="card-img-top img-fluid w-100" alt="Upcoming events" style="height: 200px; object-fit: cover;">
+                                    <span class="position-absolute bottom-0 start-0 badge  text-white fs-6" style="background-color: #44feaa; padding-right: 30%; border-radius: 0;">UPDATE</span>
+                                </div>
+                                <div class="card-body px-0 text-white">
+                                    <h3 class="card-title mb-3">Upcoming Events</h3>
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span class="text-white">May 18, 2025</span>
+                                    </div>
+                                    <a href="#" class="btn btn-link text-white p-0 fs-3">Read More ></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+{% endblock %}

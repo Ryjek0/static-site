@@ -1,0 +1,42 @@
+{% trans_default_domain 'main' %}
+<nav class="navbar navbar-expand-lg px-0" style="background-color: #1f1b29">
+    <div class="container-fluid px-0">
+        <a class="navbar-brand ms-3" href="#">
+            <a href="/">
+                <img src="{{ asset('images/top/logo.png') }}" alt="Logo" class="img-fluid" style="max-width: 150px">
+            </a>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" style="filter: invert(1)"></span>
+        </button>
+        <div class="collapse navbar-collapse flex-grow-1" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0 px-3 w-100 justify-content-center justify-content-lg-end">
+                <li class="nav-item">
+                    <a class="nav-link" href="/#news-section">
+                        {{ 'HOMEPAGE.LINK_NEWS'|trans }}
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://discord.gg/kHKM9TJcmf" target="_blank">
+                        {{ 'HOMEPAGE.LINK_SUPPORT'|trans }}
+                    </a>
+                </li>
+                <li class="nav-ittem">
+                    <a class="nav-link" href="{{ steam_shop_url }}" target="_blank">
+                        <img src="{{ asset('images/top/icon-steam.png') }}" alt="Support Icon" class="me-2" style="width: 24px; height: 24px">
+                    </a>
+                </li>
+                <li class="nav-ittem">
+                    <a class="nav-link" href="{{ android_shop_url }}" target="_blank">
+                        <img src="{{ asset('images/top/icon-android.png') }}" alt="Support Icon" class="me-2" style="width: 24px; height: 24px">
+                    </a>
+                </li>
+                <li class="nav-ittem">
+                    <a class="nav-link" href="{{ ios_shop_url }}" target="_blank">
+                        <img src="{{ asset('images/top/icon-apple.png') }}" alt="Support Icon" class="me-2" style="width: 24px; height: 24px">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
